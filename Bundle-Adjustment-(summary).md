@@ -71,3 +71,5 @@ $(J^T J + \mu I) \delta_p = J^T \epsilon$
 Это позволяет разбить систему на две:
 1.  Сначала решить *маленькую* систему (размером с кол-во камер $\times$ кол-во камер) относительно параметров камер $\delta_a$.
 2.  Затем, зная $\delta_a$, очень быстро (параллельно!) найти параметры точек $\delta_b$.
+## Информация взята:
+1. Lourakis, M. I. A. SBA: A software package for generic sparse bundle adjustment / M. I. A. Lourakis, A. A. Argyros // ACM Transactions on Mathematical Software. — 2009. — Vol. 36, No. 1. — Art. 2. — 30 p. — DOI: 10.1145/1486525.1486527.
