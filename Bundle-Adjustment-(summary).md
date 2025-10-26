@@ -76,4 +76,4 @@ $(J^T J + \mu I) \delta_p = J^T \epsilon$
 ---
 ---
 
-[[← Home]] | [[→]]
+← [[Home]] | [[→]]
